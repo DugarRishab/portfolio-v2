@@ -1,10 +1,10 @@
 import { NavItem, ServiceItem, ProjectItem } from './types';
 
 export const NAV_ITEMS: NavItem[] = [
-  { label: 'home', href: '/' },
-  { label: 'work', href: '/work' },
-  { label: 'about', href: '/about' },
-  { label: 'contact', href: '#contact' },
+  // { label: 'home', href: '/' },
+  // { label: 'work', href: '/work' },
+  // { label: 'about', href: '/about' },
+  // { label: 'contact', href: '#contact' },
 ];
 
 export const HERO_TEXT = {

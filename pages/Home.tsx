@@ -6,6 +6,7 @@ import FeaturedWork from '../components/FeaturedWork';
 import WorkGrid from '../components/WorkGrid';
 import ContactFooter from '../components/ContactFooter';
 import WorkExperiencePopup from '../components/WorkExperiencePopup';
+import WorkCarouselSection from '@/components/sections/WorkCarouselSection';
 
 const Home: React.FC = () => {
   const [activeWorkExId, setActiveWorkExId] = useState<string | null>(null);
@@ -16,7 +17,8 @@ const Home: React.FC = () => {
       <About />
       <Services />
       <FeaturedWork onShowReport={(id) => setActiveWorkExId(id)} />
-      <WorkGrid />
+      {/* <WorkGrid /> */}
+      <WorkCarouselSection />
       <ContactFooter />
 
       <WorkExperiencePopup

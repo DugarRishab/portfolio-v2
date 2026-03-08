@@ -26,39 +26,39 @@ const Hero: React.FC = () => {
         </motion.p>
 
         <div className="flex flex-col md:block">
-          <div className="flex items-center flex-wrap gap-x-6">
+          <div className="flex items-center flex gap-x-6">
             <motion.h1
-              initial={{ opacity: 0, x: -50 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.8, delay: 0.1 }}
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.2 }}
               className="text-6xl md:text-9xl font-display font-medium leading-none tracking-tight"
             >
               Design
             </motion.h1>
 
             <motion.div
-              initial={{ opacity: 0, scale: 0 }}
-              animate={{ opacity: 1, scale: 1 }}
+              initial={{ opacity: 0, width: 0 }}
+              animate={{ opacity: 1, width: '30%' }}
               transition={{ duration: 0.6, delay: 0.4 }}
-              className="hidden md:flex items-center gap-4 flex-grow mx-8"
+              className="hidden md:flex items-center gap-4 mx-8"
             >
               <div className="h-[1px] flex-grow bg-gray-700" />
-              <span className="text-6xl font-light text-white whitespace-nowrap">&</span>
+              {/* <span className="text-6xl font-light text-white whitespace-nowrap">&</span> */}
             </motion.div>
-            {/* <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 0.6, delay: 0.4 }}
-              className="md:hidden text-5xl font-light text-white mt-2"
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.6 }}
+              className="text-7xl font-medium text-white mt-2"
             >
               &
-            </motion.div> */}
+            </motion.div>
           </div>
 
           <motion.h1
-            initial={{ opacity: 0, x: 50 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8, delay: 0.3 }}
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.8 }}
             className="text-6xl md:text-9xl font-display font-medium leading-none tracking-tight mt-2 md:mt-4 md:text-right"
           >
             Development
